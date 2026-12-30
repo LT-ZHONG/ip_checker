@@ -45,4 +45,4 @@ python main.py 1.1.1.1
 
 ## 许可证
 
-仓库暂未添加许可证文件，如有复用相关问题请提交 Issue。
+本项目基于 [MIT License](LICENSE) 开源。

@@ -45,4 +45,4 @@ python main.py 1.1.1.1
 
 ## License
 
-No license file yet — please open an issue if you have questions about reuse.
+This project is licensed under the [MIT License](LICENSE).
